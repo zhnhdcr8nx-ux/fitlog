@@ -1,0 +1,16 @@
+# Local tooling / preview-server config (not part of the apps)
+.claude/
+
+# Total Battle app + notes — kept in a PRIVATE repo, never in this public one
+total-battle-stacker_14_3.html
+total-battle-stacker-v2.html
+*.docx
+
+# Redundant backup & checkpoint copies (kept locally, not pushed)
+*_backup_*.html
+*_checkpoint_*.html
+
+# OS / temp
+Thumbs.db
+.DS_Store
+*.tmp
